@@ -1,0 +1,24 @@
+feature,family,definition,pct_missing_dev,mean_dev,std_dev
+AOD,AOD,"aerosol optical depth, day t",0,0.151315,0.104504
+NO2,NO2_CO_O3,"Sentinel-5P NO2, day t",7.86,9.17205e-05,2.72186e-05
+CO,NO2_CO_O3,"Sentinel-5P CO, day t",7.86,0.0316753,0.0037627
+O3,NO2_CO_O3,"Sentinel-5P O3, day t",7.99,0.142468,0.0141733
+NO2_missing,NO2_CO_O3,1 if NO2 missing,0,0.0786062,0.269128
+CO_missing,NO2_CO_O3,1 if CO missing,0,0.0786062,0.269128
+O3_missing,NO2_CO_O3,1 if O3 missing,0,0.0799451,0.271213
+temperature_celsius,Meteorological,"temperature, day t",0,18.4672,6.20935
+pressure_mb,Meteorological,"pressure, day t",0,993.36,17.7757
+wind_u,Meteorological,"wind u-component, day t",0,0.312366,2.64036
+wind_v,Meteorological,"wind v-component, day t",0,-0.169866,1.36038
+wind_speed,Meteorological,"sqrt(u^2+v^2), day t",0,2.36098,1.83689
+doy_sin,Calendar,sin(2*pi*day_of_year/365.25),0,-0.0546746,0.688364
+doy_cos,Calendar,cos(2*pi*day_of_year/365.25),0,-0.11034,0.714859
+pm25_lag1,Lag_Rolling,PM2.5 exactly 1 day earlier (NaN if not observed),34.65,9.17539,10.3829
+pm25_lag1_missing,Lag_Rolling,1 if previous-day PM2.5 not observed,0,0.346462,0.47585
+pm25_roll3_mean,Lag_Rolling,mean PM2.5 over previous 3 days (excl. day t),10.94,9.13384,9.41643
+pm25_roll7_mean,Lag_Rolling,mean PM2.5 over previous 7 days (excl. day t),2.87,9.18261,7.7702
+pm25_roll7_std,Lag_Rolling,std PM2.5 over previous 7 days (excl. day t),8.7,3.51279,8.27104
+AOD_lag1,Lag_Rolling,AOD exactly 1 day earlier,34.65,0.146378,0.101796
+AOD_diff1,Lag_Rolling,AOD(t) - AOD(t-1),34.65,0.00235207,0.11581
+NO2_lag1,Lag_Rolling,NO2 exactly 1 day earlier,40.06,9.20404e-05,2.64775e-05
+wind_speed_lag1,Lag_Rolling,wind speed exactly 1 day earlier,34.65,2.31383,1.80425

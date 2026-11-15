@@ -1,0 +1,46 @@
+scheme,fold,treatment,p99_threshold,n_train,rmse,mae,r2
+temporal,0,keep extremes (chosen),35.1329,3531,6.86015,3.44827,0.262292
+temporal,0,winsorise train target at P99,35.1329,3531,6.89037,3.50167,0.255779
+temporal,0,drop train rows above P99,35.1329,3495,6.87887,3.46569,0.258262
+temporal,1,keep extremes (chosen),32.6109,6949,12.2584,3.96279,-0.0867337
+temporal,1,winsorise train target at P99,32.6109,6949,12.0422,3.94756,-0.0487389
+temporal,1,drop train rows above P99,32.6109,6879,12.0123,3.91311,-0.043537
+temporal,2,keep extremes (chosen),31.3698,11153,13.4653,4.44247,0.124673
+temporal,2,winsorise train target at P99,31.3698,11153,13.5293,4.47855,0.116332
+temporal,2,drop train rows above P99,31.3698,11041,13.5925,4.51198,0.108055
+temporal,3,keep extremes (chosen),32.1069,17180,5.93705,3.85464,0.264264
+temporal,3,winsorise train target at P99,32.1069,17180,6.39346,4.18357,0.146799
+temporal,3,drop train rows above P99,32.1069,17008,6.48005,4.23117,0.12353
+temporal,4,keep extremes (chosen),32.5817,23231,9.36446,3.80422,0.12234
+temporal,4,winsorise train target at P99,32.5817,23231,9.50821,3.95816,0.0951885
+temporal,4,drop train rows above P99,32.5817,22998,9.5327,3.93458,0.0905223
+spatial,0,keep extremes (chosen),32.1365,24608,10.7414,4.07222,0.114727
+spatial,0,winsorise train target at P99,32.1365,24608,10.8829,4.2258,0.091254
+spatial,0,drop train rows above P99,32.1365,24361,10.9071,4.20788,0.0872034
+spatial,1,keep extremes (chosen),32.8498,22777,10.6936,4.24981,0.127848
+spatial,1,winsorise train target at P99,32.8498,22777,10.7498,4.3473,0.11865
+spatial,1,drop train rows above P99,32.8498,22549,10.7762,4.31536,0.114308
+spatial,2,keep extremes (chosen),31.8966,25850,10.8707,4.16248,0.115095
+spatial,2,winsorise train target at P99,31.8966,25850,10.9115,4.36629,0.108438
+spatial,2,drop train rows above P99,31.8966,25591,10.936,4.33052,0.104434
+spatial,3,keep extremes (chosen),32.5819,24026,8.68818,4.13918,0.180669
+spatial,3,winsorise train target at P99,32.5819,24026,8.89309,4.35049,0.141566
+spatial,3,drop train rows above P99,32.5819,23785,8.90239,4.31303,0.13977
+spatial,4,keep extremes (chosen),33.16,25223,5.48191,3.73705,0.256938
+spatial,4,winsorise train target at P99,33.16,25223,5.94888,4.09316,0.124955
+spatial,4,drop train rows above P99,33.16,24970,6.06304,4.1725,0.0910464
+standard,0,keep extremes (chosen),32.6864,24496,6.45482,3.88121,0.324495
+standard,0,winsorise train target at P99,32.6864,24496,6.67886,4.01707,0.276791
+standard,0,drop train rows above P99,32.6864,24251,6.74061,4.02375,0.263355
+standard,1,keep extremes (chosen),32.3992,24497,9.89049,4.03857,0.129886
+standard,1,winsorise train target at P99,32.3992,24497,10.0772,4.25958,0.0967184
+standard,1,drop train rows above P99,32.3992,24252,10.0944,4.24229,0.0936381
+standard,2,keep extremes (chosen),32.5836,24497,8.77186,4.08792,0.1675
+standard,2,winsorise train target at P99,32.5836,24497,8.97054,4.27624,0.129362
+standard,2,drop train rows above P99,32.5836,24252,8.9935,4.26278,0.124898
+standard,3,keep extremes (chosen),32.7408,24497,11.2731,3.97027,0.0774211
+standard,3,winsorise train target at P99,32.7408,24497,11.1646,4.16382,0.0951006
+standard,3,drop train rows above P99,32.7408,24252,11.1966,4.11427,0.0899093
+standard,4,keep extremes (chosen),32.0021,24497,10.795,4.26705,0.135186
+standard,4,winsorise train target at P99,32.0021,24497,11.0276,4.47277,0.0975101
+standard,4,drop train rows above P99,32.0021,24252,11.0564,4.46558,0.0927971
