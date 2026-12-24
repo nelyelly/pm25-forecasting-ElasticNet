@@ -1,0 +1,2 @@
+model_id,model_group,description,pipeline_hash,library_versions,python_version,hardware,search_strategy,n_trials,search_space_id,fold_file,start_time,end_time,git_commit,notes
+elasticnet_pm25,G2,"ElasticNet, past PM2.5 lags, horizon 1 day, shared folds",df061a125b,"{""sklearn"": ""1.9.0"", ""numpy"": ""2.4.6"", ""pandas"": ""3.0.3"", ""scipy"": ""1.18.0""}",3.14.6,Windows AMD64; 4 CPU; no GPU,grid (nested CV),25,G2_v1,folds_temporal.json; folds_spatial.json; folds_standard.json,2026-12-22T22:24:15,2026-12-22T22:28:13,,"seed=42; final alpha=0.1, l1_ratio=0.1"
